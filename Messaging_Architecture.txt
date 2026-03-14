@@ -1,0 +1,15 @@
+Client (Postman / Frontend)
+        |
+        v
+Spring Boot API
+        |
+        |----> Kafka Producer ----> Kafka Topic ----> Kafka Consumer
+        |                                                |
+        |                                                v
+        |                                         Message Service
+        |                                                |
+        |                                -----------------------------
+        |                                |                           |
+        v                                v                           v
+    Redis Cache                    Database                    Notification
+ (recent messages)              (message history)

@@ -1,0 +1,1 @@
+Client -> Controller -> Kafka Producer -> Kafka Topic -> Kafka Consumer -> Service -> DB+Redis
